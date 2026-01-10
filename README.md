@@ -46,14 +46,6 @@ Get hands-on with **video tutorials**, **project walkthroughs**, and **AI concep
 
 ---
 
-## 🧩 Google Interview Prep Resources
-
-Everything I used for my **Google Interview Preparation** — Books, YouTube Channels, GitHub Repos, and Blogs:
-
-📘 **[Comprehensive Prep Resources](https://bit.ly/45JEYOp)**
-
----
-
 ## 📚 Recommended Books
 
 ### 1. [Designing Machine Learning Systems](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/)
